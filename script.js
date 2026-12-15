@@ -1,7 +1,7 @@
 /* ============ PERSONALIZE HERE ============ */
 const CONFIG = {
-  name: "Chaitanya Sister",
-  from: "Your brother, Mohammad",
+  name: "Sanjana",
+  from: "Your friend, Shahid",
   heroLine: "May this year be gentle, bright, and full of everything you love. ✨",
   footer: "You are loved, always.",
   // Optional: put an mp3 next to index.html and set e.g. "song.mp3". Leave "" to use the built-in birthday tune.
@@ -12,17 +12,19 @@ const CONFIG = {
     ["💖","You deserve all the love in the world."],
     ["🌈","May this year paint your life in happy colors."],
     ["🦋","May you always feel light and free."],
-    ["☀️","Stay as bright as you are, Chaitanya Sister."],
+    ["☀️","Stay as bright as you are, Sanjana Sister."],
     ["🍰","Wishing you sweet days and sweeter moments."],
     ["🌙","May your nights be peaceful and your dreams brave."],
     ["💫","Your smile makes everything better."],
     ["🎈","May laughter follow you everywhere."],
     ["🌷","Grow, glow, and never doubt yourself."],
-    ["👑","You are strong, kind, and wonderful."]
+    ["👑","You are strong, kind, and wonderful."],
+    ["📚","Thank you for being one of my best school friends."]
   ],
   letter: [
-    "Dear Chaitanya Sister,",
-    "Happy birthday, my dear sister. I wanted to make something that does what words alone never quite manage: tell you how much you mean to me.",
+    "Dear Sanjana,",
+    "Happy birthday, my dear friend. I wanted to make something that does what words alone never quite manage: tell you how much you mean to me.",
+    "You are also one of my best school friends. The school memories, smiles, and little moments we shared will always stay special to me.",
     "Thank you for being the person you are. Your kindness, your laughter, and the way you care about the people around you make our family brighter.",
     "I may not say it often enough, but I am proud of you. Whatever you dream of, whatever you choose, I will be right behind you, cheering the loudest.",
     "On the hard days, call me. On the happy days, call me too. I am always on your side, now and forever.",
@@ -30,17 +32,18 @@ const CONFIG = {
   ],
   surprises: [
     "You are also my  sister.💖",
+    "No matter how many years pass, you are one of my best school friends. 📚",
     "Coupon: one free favorite snack, redeemable anytime. 🍫",
-    "You are braver than you think, Chaitanya Sister. 🌟",
+    "You are braver than you think, Sanjana . 🌟",
     "Reminder: you are loved, and I am so proud of you. 🥹",
-    "Today the whole day is yours. Be the princess. 👑",
-    "Coupon: one big hug, delivered on demand. 🤗",
-    "Fun fact: the world is a better place with you in it. 🌍"
+    "Today the whole day is yours. Enjoy your little moments. 👑",
+    "Coupon:Always respect from my side .🤗",
+    "Fun fact: the world is a better place when you are around. 🌍"
   ],
   photos: [
-    {src: "images/photo1.png", caption: "Radiant & Graceful ✨", position: "center 12%"},
-    {src: "images/photo2.png", caption: "That Beautiful Smile 🌸", position: "center 10%"},
-    {src: "images/photo3.png", caption: "Lighting up every moment 💫", position: "center 18%"}
+    {src: "images/photo1.jpeg", caption: "Radiant & Graceful ✨", position: "center 18%"},
+    {src: "images/photo2.jpeg", caption: "That Beautiful Smile 🌸", position: "center 25%"},
+    {src: "images/photo3.jpeg", caption: "Lighting up every moment 💫", position: "center 20%"}
   ]
 };
 /* ============ END PERSONALIZE ============ */
